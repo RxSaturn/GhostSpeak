@@ -1,0 +1,6 @@
+﻿allowBuilds:
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - '@fontsource-variable/bricolage-grotesque@5.3.2'
+  - '@tauri-apps/cli*'

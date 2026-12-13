@@ -1,0 +1,33 @@
+﻿# Dependencies
+node_modules/
+
+# Build & test outputs
+dist/
+dev-dist/
+build/
+coverage/
+
+# Rust & Tauri generated artifacts
+/target/
+src-tauri/target/
+src-tauri/gen/
+voices_cache.json
+settings.json
+
+# Environment & local dumps
+.env
+.env.*
+!.env.example
+.aistudio/
+metadata.json
+*-dump.txt
+*.log
+*.tmp
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
