@@ -7,13 +7,13 @@
 **Overlay nativo ultraleve de voz em tempo real para Windows**  
 Síntese neural Edge 100% em RAM, saída dupla WASAPI (VB-Cable + Fone), Ghost Fade e retorno automático de foco Win32 para jogos.
 
-[![Release](https://img.shields.io/github/v/release/RxSaturn/GhostSpeak?include_prereleases&style=flat-square&logo=github&label=Release&color=F05D38)](https://https://github.com/releases/latest)
-[![Installer Size](https://img.shields.io/badge/Installer-2.67%20MB-16B389?style=flat-square&logo=windows11&logoColor=white)](https://https://github.com/releases/latest)
+[![Release](https://img.shields.io/github/v/release/RxSaturn/GhostSpeak?include_prereleases&style=flat-square&logo=github&label=Release&color=F05D38)](https://github.com/RxSaturn/GhostSpeak/issues/RxSaturn/GhostSpeak/releases/RxSaturn/GhostSpeak/releases/latest)
+[![Installer Size](https://img.shields.io/badge/Installer-2.67%20MB-16B389?style=flat-square&logo=windows11&logoColor=white)](https://github.com/RxSaturn/GhostSpeak/issues/RxSaturn/GhostSpeak/releases/RxSaturn/GhostSpeak/releases/latest)
 [![Stack](https://img.shields.io/badge/Stack-Tauri%20v2%20%C2%B7%20Rust%20%C2%B7%20React%2019-2563EB?style=flat-square&logo=tauri&logoColor=white)](#stack-técnica)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-1E1E23?style=flat-square&logo=windows&logoColor=white)](#desenvolvimento-testes-e-build-exe-nsis)
 [![License: MIT](https://img.shields.io/badge/License-MIT-E8A71A?style=flat-square)](LICENSE)
 
-[**⬇ Baixar Instalador Windows (.exe · 2.67 MB)**](https://https://github.com/releases/latest) · [**Reportar Bug**](https://https://github.com/issues)
+[**⬇ Baixar Instalador Windows (.exe · 2.67 MB)**](https://github.com/RxSaturn/GhostSpeak/issues/RxSaturn/GhostSpeak/releases/RxSaturn/GhostSpeak/releases/latest) · [**Reportar Bug**](https://github.com/RxSaturn/GhostSpeak/issues/RxSaturn/GhostSpeak/releases/RxSaturn/GhostSpeak/issues)
 
 </div>
 
@@ -123,5 +123,5 @@ O instalador final será gerado em:
 ---
 
 <p align="center">
-  © GhostSpeak™ 2026 · Feito com ♥ por <a href="https://github.com/RxSaturn"><strong>RxSaturn</strong></a> · Licença MIT
+  © GhostSpeak™ 2026 · Feito com ♥ por <a href="https://github.com/RxSaturn/GhostSpeak/issues/RxSaturn/GhostSpeak/releases/RxSaturn"><strong>RxSaturn</strong></a> · Licença MIT
 </p>
