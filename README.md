@@ -13,7 +13,7 @@ Síntese neural Edge 100% em RAM, saída dupla WASAPI (VB-Cable + Fone), Ghost F
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-1E1E23?style=flat-square&logo=windows&logoColor=white)](#desenvolvimento-testes-e-build-exe-nsis)
 [![License: MIT](https://img.shields.io/badge/License-MIT-E8A71A?style=flat-square)](LICENSE)
 
-[**⬇ Baixar Instalador Windows (.exe · 2.67 MB)**](https://github.com/RxSaturn/GhostSpeak/issues/RxSaturn/GhostSpeak/releases/RxSaturn/GhostSpeak/releases/latest) · [**Reportar Bug**](https://github.com/RxSaturn/GhostSpeak/issues/RxSaturn/GhostSpeak/releases/RxSaturn/GhostSpeak/issues)
+[**⬇ Baixar Instalador Windows (.exe · 2.67 MB)**](https://github.com/RxSaturn/GhostSpeak/releases/latest) · [**Reportar Bug**](https://github.com/RxSaturn/GhostSpeak/issues)
 
 </div>
 
@@ -123,5 +123,5 @@ O instalador final será gerado em:
 ---
 
 <p align="center">
-  © GhostSpeak™ 2026 · Feito com ♥ por <a href="https://github.com/RxSaturn/GhostSpeak/issues/RxSaturn/GhostSpeak/releases/RxSaturn"><strong>RxSaturn</strong></a> · Licença MIT
+  © GhostSpeak™ 2026 · Feito com ♥ por <a href="https://github.com/RxSaturn/"><strong>RxSaturn</strong></a> · Licença MIT
 </p>
