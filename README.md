@@ -5,15 +5,15 @@
 # GhostSpeak™ HUD
 
 **Overlay nativo ultraleve de voz em tempo real para Windows**  
-Síntese neural Edge em RAM, saída dupla de áudio (Cabo Virtual + Headset), transparência inteligente e devolução automática de foco para jogos.
+Síntese neural Edge 100% em RAM, saída dupla WASAPI (VB-Cable + Fone), Ghost Fade e retorno automático de foco Win32 para jogos.
 
-[![Release](https://shields.io)](https://github.com)
-[![Installer Size](https://shields.io)](https://github.com)
-[![Stack](https://shields.io)](#stack-técnica)
-[![Platform](https://shields.io)](#desenvolvimento-testes-e-build-exe-nsis)
-[![License: MIT](https://shields.io)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/RxSaturn/GhostSpeak?include_prereleases&style=flat-square&logo=github&label=Release&color=F05D38)](https://https://github.com/releases/latest)
+[![Installer Size](https://img.shields.io/badge/Installer-2.67%20MB-16B389?style=flat-square&logo=windows11&logoColor=white)](https://https://github.com/releases/latest)
+[![Stack](https://img.shields.io/badge/Stack-Tauri%20v2%20%C2%B7%20Rust%20%C2%B7%20React%2019-2563EB?style=flat-square&logo=tauri&logoColor=white)](#stack-técnica)
+[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-1E1E23?style=flat-square&logo=windows&logoColor=white)](#desenvolvimento-testes-e-build-exe-nsis)
+[![License: MIT](https://img.shields.io/badge/License-MIT-E8A71A?style=flat-square)](LICENSE)
 
-[**⬇ Baixar Instalador Windows (.exe · 2.67 MB)**](https://github.com) · [**Reportar Bug**](https://github.com)
+[**⬇ Baixar Instalador Windows (.exe · 2.67 MB)**](https://https://github.com/releases/latest) · [**Reportar Bug**](https://https://github.com/issues)
 
 </div>
 
@@ -22,17 +22,15 @@ Síntese neural Edge em RAM, saída dupla de áudio (Cabo Virtual + Headset), tr
 ## Interface & Capturas de Tela / Screenshots
 
 <p align="center">
-  <img src="docs/screenshots/01-hud-soundboard-dark.png" alt="GhostSpeak HUD — Modo Expandido Dark OLED e Soundboard" width="49%" />
-  <img src="docs/screenshots/02-voice-command-palette.png" alt="GhostSpeak HUD — Paleta de Busca de Vozes e Favoritos" width="49%" />
+  <img src="docs/screenshots/01-hud-soundboard-dark.png" alt="GhostSpeak HUD — Dark OLED & Soundboard" width="49%" />
+  <img src="docs/screenshots/02-voice-command-palette.png" alt="GhostSpeak HUD — Voice Command Palette" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/screenshots/03-settings-dual-sink.png" alt="GhostSpeak HUD — Configurações Modulares, Dual-Sink e Atalhos" width="49%" />
-  <img src="docs/screenshots/04-hud-compact-light.png" alt="GhostSpeak HUD — Modo Compacto e Tema Claro Warm Paper" width="49%" />
+  <img src="docs/screenshots/03-settings-dual-sink.png" alt="GhostSpeak HUD — Dual-Sink & Hotkeys" width="49%" />
+  <img src="docs/screenshots/04-hud-compact-light.png" alt="GhostSpeak HUD — Compact & Light Mode" width="49%" />
 </p>
 
 ---
-
-
 ## Por que o GhostSpeak™ HUD existe / Architecture Highlights
 
 Construído para eliminar de vez as dependências pesadas de setups legados de TTS no Windows:
