@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Ultraleve Windows Text-to-Speech HUD com Edge TTS em memória, roteamento Dual-Sink e retorno de foco Win32"
 authors = ["RxSaturn"]
 license = "MIT"
-repository = "https://github.com"
+repository = "https://github.com/RxSaturn/GhostSpeak"
 edition = "2021"
 rust-version = "1.80"
 

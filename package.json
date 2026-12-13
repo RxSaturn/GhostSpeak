@@ -3,11 +3,11 @@
   "private": true,
   "version": "0.1.0",
   "description": "Ultra-lightweight native Windows Text-to-Speech HUD with in-memory Edge TTS, Dual-Sink audio routing, and Win32 focus return.",
-  "author": "RxSaturn (https://github.com)",
+  "author": "RxSaturn (https://github.com/RxSaturn)",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com"
+    "url": "https://github.com/RxSaturn/GhostSpeak.git"
   },
   "type": "module",
   "scripts": {
