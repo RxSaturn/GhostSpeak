@@ -1,10 +1,37 @@
+<div align="center">
+
+<img src="public/icon.svg" alt="GhostSpeak Logo" width="88" height="88" />
+
 # GhostSpeak™ HUD
 
-> **Ultraleve Windows Text-to-Speech HUD** — síntese neural **Edge TTS 100% em memória** com **roteamento Dual-Sink nativo** (Cabo Virtual + Fone de Ouvido), **Always on Top + Ghost Fade** e **retorno automático de foco Win32** para jogos e chamadas.
->
-> *Ultra-lightweight native Windows Text-to-Speech HUD powered by Tauri v2 (Rust) + React 19 + TypeScript + Tailwind CSS v4.*
+**Overlay nativo ultraleve de voz em tempo real para Windows**  
+Síntese neural Edge em RAM, saída dupla de áudio (Cabo Virtual + Headset), transparência inteligente e devolução automática de foco para jogos.
+
+[![Release](https://shields.io)](https://github.com)
+[![Installer Size](https://shields.io)](https://github.com)
+[![Stack](https://shields.io)](#stack-técnica)
+[![Platform](https://shields.io)](#desenvolvimento-testes-e-build-exe-nsis)
+[![License: MIT](https://shields.io)](LICENSE)
+
+[**⬇ Baixar Instalador Windows (.exe · 2.67 MB)**](https://github.com) · [**Reportar Bug**](https://github.com)
+
+</div>
 
 ---
+
+## Interface & Capturas de Tela / Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/01-hud-soundboard-dark.png" alt="GhostSpeak HUD — Modo Expandido Dark OLED e Soundboard" width="49%" />
+  <img src="docs/screenshots/02-voice-command-palette.png" alt="GhostSpeak HUD — Paleta de Busca de Vozes e Favoritos" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/screenshots/03-settings-dual-sink.png" alt="GhostSpeak HUD — Configurações Modulares, Dual-Sink e Atalhos" width="49%" />
+  <img src="docs/screenshots/04-hud-compact-light.png" alt="GhostSpeak HUD — Modo Compacto e Tema Claro Warm Paper" width="49%" />
+</p>
+
+---
+
 
 ## Por que o GhostSpeak™ HUD existe / Architecture Highlights
 
